@@ -95,3 +95,45 @@ streamlit run app.py
 - XGBoost
 - pandas, numpy, matplotlib, seaborn
 - pdfplumber, docx2txt
+
+---
+
+##  📈 Future Enhancements
+
+🔹 Integrate Deep Learning models (LSTM, BERT)
+
+🔹 Build a web interface using Flask/React
+
+🔹 Improve dataset size and accuracy
+
+🔹 Deploy on cloud (AWS / Heroku)
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to fork this repository and submit a pull request.
+
+---
+
+## 👩‍💻 Author
+
+Akhila Ohmkumar
+
+BE Computer Engineering 
+
+---
+
+## ⭐ Acknowledgements
+
+Open-source datasets
+
+Scikit-learn documentation
+
+NLP resources
+
+---
+
+## 📌 License
+
+This project is open-source and available under the MIT License.
